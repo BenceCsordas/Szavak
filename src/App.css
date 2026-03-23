@@ -1,0 +1,71 @@
+body {
+  background-color: bisque;
+  width: 90%;
+  margin: 0 auto;
+ 
+}
+.mainDiv {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.szavakDiv{
+  background-color: lightgreen;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 2px 2px 5px black;
+  display: flex;
+  gap: 10px;
+  flex-direction: row;
+  position: relative;
+}
+.szavakDiv p {
+  border: 1px solid green;
+  border-radius: 5px;
+  background-color: #fff;
+  padding: 10px;
+}
+.szavakDiv p:hover{
+  background-color: green;
+  color: white;
+  cursor: pointer;
+}
+.szavakHolder {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 2px 2px 5px black;
+  gap: 10px;
+  position: relative;
+  min-height: 40px;
+}
+.szavakHolder p{
+  border: 1px solid green;
+  border-radius: 5px;
+  padding: 10px;
+}
+.szavakHolder p:hover{
+  background-color: green;
+  color: white;
+  cursor: pointer;
+}
+
+.darab {
+  position: absolute;
+  right: 20px;
+  bottom: -15px;
+  background-color: lightgreen;
+  border-radius: 5px;
+  border: 1px solid green;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.darab img:hover{
+  background-color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+}
